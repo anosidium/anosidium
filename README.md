@@ -28,9 +28,9 @@ Skilled in `Swift`, `AppKit` (`Cocoa`), `UIKit` (`Cocoa Touch`) and `SwiftUI`. A
 
 Published native Mac and iOS apps, including:
 
-- [**HacKit**](https://apps.apple.com/app/id1549557075) – a native Mac app for browsing Hacker News
+- [**HacKit**](https://apps.apple.com/app/id1549557075) – a native Mac app for browsing [Hacker News](https://news.ycombinator.com)
+- [**Oliphaunt**](https://apps.apple.com/app/id6745527185) – a native Mac client for [Mastodon](https://joinmastodon.org), the federated social network
 - [**AirStudy**](https://apps.apple.com/app/id1522666005) and [**GetCertified**](https://apps.apple.com/app/id1523119493) – iOS apps
-- Currently building [**Oliphaunt**](https://testflight.apple.com/join/Epq1P3Cw) – a native Mac client for the [Mastodon](https://joinmastodon.org) social network. Not a web wrapper, Electron, Catalyst or SwiftUI-first app
 
 Experienced in **Swift**, **AppKit (Cocoa)**, **UIKit (Cocoa Touch)** and **SwiftUI**, with a focus on building high-performance, well-integrated apps that adhere to Apple’s platform design language and conventions.
 
